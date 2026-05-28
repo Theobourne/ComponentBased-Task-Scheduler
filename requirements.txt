@@ -1,0 +1,12 @@
+# CronFlow Package Dependencies
+
+# CronFlow has zero external dependencies!
+# The library runs purely on the standard Python library:
+# - threading
+# - concurrent.futures
+# - datetime
+# - logging
+# - time
+
+# Optional development tools used:
+pdoc>=14.0.0
